@@ -1,0 +1,1 @@
+This AI is not meant for anything other than asking simple questions, as it returns it's answers directly from Wikipedia.
